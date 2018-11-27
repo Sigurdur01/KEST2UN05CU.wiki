@@ -1,0 +1,1 @@
+27.11: Byrjaði á framework ekki ip's eða neytt bara tengingu, vantar í office network síma, tölvur o.sfv
