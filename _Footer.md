@@ -1,0 +1,1 @@
+Er búin að vera veikur á mjög mörgum dögum
