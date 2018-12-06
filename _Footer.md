@@ -1,1 +1,0 @@
-4.12.2018:Gerði dhcp og gerði alla routers til að leyfa dhcp broadcast
